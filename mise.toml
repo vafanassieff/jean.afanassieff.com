@@ -1,0 +1,6 @@
+[settings]
+lockfile = true
+
+# - node → package.json#devEngines.runtime
+# - pnpm → package.json#packageManager
+idiomatic_version_file_enable_tools = ["node", "pnpm"]
